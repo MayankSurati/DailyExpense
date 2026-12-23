@@ -1,0 +1,6 @@
+api/
+node_modules/
+dist/
+.env
+/package-lock.json
+.DS_Store

@@ -1,0 +1,16 @@
+services:
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: expense_saas
+      MYSQL_USER: expense
+      MYSQL_PASSWORD: secret
+      MYSQL_ROOT_PASSWORD: rootsecret
+    ports: ["127.0.0.1:3306:3306"]
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-uexpense", "-psecret"]
+      interval: 5s
+      retries: 20
+    volumes: ["mysql-data:/var/lib/mysql"]
+volumes:
+  mysql-data:

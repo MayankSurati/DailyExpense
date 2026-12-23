@@ -1,0 +1,11 @@
+.git
+.env
+.env.*
+!.env.example
+**/node_modules
+**/vendor
+**/dist
+api
+**/database/*.sqlite
+**/storage/logs/*
+npm-debug.log
